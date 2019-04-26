@@ -1,0 +1,2 @@
+Welcome to the g00363430 wiki!
+Welcome to the G00363430 wiki! This is a simple weather app. In settings tab user enters name of the city. App pulls data from openweather api server. Home tab then displays current weather in that city in a form of a simple text message.
